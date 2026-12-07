@@ -27,6 +27,7 @@
 - [Best Plumber Sc Rock Hill | Bravo & Sons](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/best-plumber-sc-rock-hill/): Best Plumber Sc Rock Hill for home and business plumbing repairs. Call Bravo & Sons Plumbing to explain the problem and ask about service in Rock Hill.
 
 ## Newsroom
+- [Rock Hill Customers Get Bravo & Sons Water Heater Installation Guide and Media](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/2026-12-07-rock-hill-customers-get-bravo-sons-water-heater/): Bravo & Sons Plumbing has published a water heater installation guide, video, podcast episode and audio version for Rock Hill readers. (2026-12-07)
 - [Rock Hill Readers Can Explore Bravo & Sons’ Drain Cleaning Guide and Media](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/2026-12-07-rock-hill-readers-can-explore-bravo-sons-drain/): Bravo & Sons Plumbing has published a Rock Hill drain cleaning guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-07)
 - [Bravo & Sons Adds Emergency Plumbing Resources for Rock Hill Homes and Businesses](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/2026-12-07-bravo-sons-adds-emergency-plumbing-resources-for/): Bravo & Sons Plumbing has released an Emergency Plumbing Rock Hill guide, along with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-07)
 - [Bravo & Sons Plumbing Shares Rock Hill Repair Guide and Audio Editions](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/2026-11-29-bravo-sons-plumbing-shares-rock-hill-repair-guide/): Bravo & Sons Plumbing published a Rock Hill plumbing repair guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-29)
@@ -42,4 +43,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/rss.xml)
-- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site/about/)
+- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site/water-heater-installation-rock-hill/)
