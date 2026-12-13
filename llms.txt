@@ -15,7 +15,6 @@
 - HVAC contractor
 
 ## Guides
-- [HVAC Contractor Rock Hill](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/hvac-contractor-rock-hill/): Need an HVAC Contractor Rock Hill residents can call for heating and air conditioning? Talk with Bravo & Sons Plumbing about your service needs today.
 - [Plumber in Rock Hill SC for Plumbing Help](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/plumber-in-rock-hill-sc/): Need a Plumber in Rock Hill SC? Get careful help with plumbing repairs, routine maintenance, and emergencies for your Rock Hill home or business. Call today.
 - [Plumber Sc Rock Hill for Home Plumbing Help](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/plumber-sc-rock-hill/): Searching for Plumber Sc Rock Hill? Get help with plumbing repairs, maintenance, and emergency service in Rock Hill. Contact Bravo & Sons Plumbing today.
 - [Plumber Rock Hill Homeowners Can Call](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/plumber-rock-hill/): Need a plumber in Rock Hill? Get careful plumbing help for home or work from Bravo & Sons Plumbing. Call today for service, including emergencies.
@@ -23,8 +22,14 @@
 - [Emergency Plumbing Rock Hill for Urgent Problems](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/emergency-plumbing-rock-hill/): Emergency Plumbing Rock Hill for urgent water problems and repairs. Call Bravo & Sons Plumbing in Rock Hill any time for help at your home or business.
 - [Drain Cleaning Rock Hill for Slow or Blocked Drains](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/drain-cleaning-rock-hill/): Drain Cleaning Rock Hill for slow or blocked drains. Call Bravo & Sons Plumbing in Rock Hill to discuss your home or business plumbing issue today.
 - [Water Heater Installation Rock Hill](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/water-heater-installation-rock-hill/): Water Heater Installation Rock Hill with careful planning for your home or business. Call Bravo & Sons Plumbing to discuss your installation today.
+- [HVAC Contractor Rock Hill](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/hvac-contractor-rock-hill/): Need an HVAC Contractor Rock Hill residents can call for heating and air conditioning? Talk with Bravo & Sons Plumbing about your service needs today.
 - [Top Plumber Sc in Rock Hill | Bravo & Sons](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/top-plumber-sc-in-rock-hill/): Top Plumber Sc in Rock Hill for careful plumbing help at home. Call Bravo & Sons Plumbing today to discuss your repair or installation needs with our team.
 - [Best Plumber Sc Rock Hill | Bravo & Sons](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/best-plumber-sc-rock-hill/): Best Plumber Sc Rock Hill for home and business plumbing repairs. Call Bravo & Sons Plumbing to explain the problem and ask about service in Rock Hill.
+- [Air Conditioning Repair in Rock Hill for Businesses](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/air-conditioning-repair-in-rock-hill-for-businesses/): For air conditioning repair in rock hill for businesses, look for a contractor who can diagnose your system, explain the repair options, and work around your
+- [What to Ask HVAC Contractor in Rock Hill Before Booking?](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/what-to-ask-hvac-contractor-in-rock-hill-before-booking/): If you're asking what to ask an HVAC contractor in Rock Hill before booking, start with the work plan, written estimate, timing, and who handles permits or
+- [Who Is the Best Plumber in Rock Hill for Leaks?](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/who-is-the-best-plumber-in-rock-hill-for-leaks/): If you're asking, "who is the best plumber in rock hill for leaks?" I can't point to an independent ranking that names one best provider for every home and
+- [Can I Book Furnace Repair in Rock Hill?](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/can-i-book-furnace-repair-in-rock-hill/): If you're asking, "can i book furnace repair in rock hill?" Yes, you can request furnace repair from a heating or HVAC contractor serving the area.
+- [Water Leak Repair in Rock Hill for Rental Homes](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/water-leak-repair-in-rock-hill-for-rental-homes/): If you're asking about water leak repair in Rock Hill for rental homes, the first step is to find and stop the source of the water, then check whether the lea
 
 ## Newsroom
 - [Rock Hill Property Owners Get a New HVAC Contractor Guide From Bravo & Sons](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/2026-12-07-rock-hill-property-owners-get-a-new-hvac/): Bravo & Sons Plumbing has released an HVAC contractor guide for Rock Hill, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-07)
@@ -43,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/rss.xml)
-- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site/news/2026-12-07-new-water-heater-planning-guide-gives-rock-hill-property/)
+- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site/about/)
