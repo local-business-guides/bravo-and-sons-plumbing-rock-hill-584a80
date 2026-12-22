@@ -48,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/bravo-and-sons-plumbing-rock-hill-584a80/news/rss.xml)
-- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site)
+- [Main resource site](https://bravo-sons-plumbing-rock-hill.localwebsites.chatgpt.site/news/2026-12-21-new-bravo-sons-guide-gives-rock-hill-residents-a-starting/)
